@@ -1,4 +1,4 @@
-FROM gradle:9.8.2-jdk21 AS build
+FROM gradle:9.9.2-jdk21 AS build
 WORKDIR /workspace
 COPY settings.gradle.kts build.gradle.kts ./
 RUN --mount=type=cache,target=/home/gradle/.gradle/caches gradle --no-daemon dependencies > /dev/null
